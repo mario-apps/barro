@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#b5532a">
+  <meta name="description" content="Pedidos, muestras, inventario y catálogo de artículos de barro">
+  <title>Barro Ana Lucía</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-logo">🏺</span>
+      <div>
+        <h1 id="bizName">Barro Ana Lucía</h1>
+        <p id="todayLabel" class="sub"></p>
+      </div>
+    </div>
+    <button class="icon-btn" id="catBtn" title="Catálogo por WhatsApp">📤</button>
+  </header>
+
+  <main id="view"></main>
+
+  <button class="fab" id="fab" aria-label="Nuevo">＋</button>
+
+  <nav class="bottom-nav">
+    <button data-tab="inicio" class="active"><span>🏠</span>Inicio</button>
+    <button data-tab="pedidos"><span>📋</span>Pedidos</button>
+    <button data-tab="productos"><span>🏺</span>Productos</button>
+    <button data-tab="clientes"><span>🏨</span>Clientes</button>
+    <button data-tab="mas"><span>☰</span>Más</button>
+  </nav>
+
+  <div class="sheet-backdrop" id="backdrop"></div>
+  <section class="sheet" id="sheet" aria-modal="true" role="dialog"></section>
+  <div class="toast" id="toast"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
